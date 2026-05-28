@@ -1,0 +1,16 @@
+# Simulator outputs
+*.vcd
+*.vvp
+*.fst
+*.wlf
+*.out
+*.log
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
